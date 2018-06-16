@@ -1,0 +1,1 @@
+![Magenteiro.com](https://www.magenteiro.com/skin/frontend/smartwave/porto_custom/images/logo.png)
